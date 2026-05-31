@@ -1,0 +1,1 @@
+Raspakuj ZIP i uploaduj sve fajlove + ceo assets folder u GitHub root.
